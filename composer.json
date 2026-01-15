@@ -1,0 +1,62 @@
+{
+    "name": "claude-code-book/design-patterns",
+    "description": "A comprehensive collection of PHP design patterns with practical examples and implementations",
+    "type": "library",
+    "keywords": [
+        "design-patterns",
+        "php",
+        "strategy-pattern",
+        "repository-pattern",
+        "observer-pattern",
+        "event-dispatcher",
+        "builder-pattern",
+        "best-practices"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "ClaudeCodeBook",
+            "email": "your-email@example.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "psr/log": "^3.0",
+        "ext-pdo": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5",
+        "phpstan/phpstan": "^1.10",
+        "squizlabs/php_codesniffer": "^3.7"
+    },
+    "autoload": {
+        "psr-4": {
+            "DesignPatterns\\Strategy\\": "src/Strategy/",
+            "DesignPatterns\\Repository\\": "src/Repository/",
+            "DesignPatterns\\Observer\\": "src/Observer/",
+            "DesignPatterns\\Event\\": "src/Event/",
+            "DesignPatterns\\Builder\\": "src/Builder/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "DesignPatterns\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "test-coverage": "phpunit --coverage-html coverage",
+        "phpstan": "phpstan analyse src tests --level=max",
+        "cs-check": "phpcs --standard=PSR12 src tests",
+        "cs-fix": "phpcbf --standard=PSR12 src tests"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true,
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

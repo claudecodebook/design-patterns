@@ -1,0 +1,8 @@
+# ides
+.idea
+
+# phpunit
+.phpunit.result.cache
+
+# vendors
+vendor
